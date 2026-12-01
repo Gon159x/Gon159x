@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=React+%7C+React+Native+%7C+Node.js;Next.js+and+TypeScript;AI+agents+and+RAG;Based+in+San+Luis%2C+Argentina" alt="React, React Native, Node.js, Next.js, TypeScript, AI agents and RAG" />
 
-<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" height="56" alt="Visit my portfolio" /></a>
+<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" width="370" alt="Visit my portfolio" /></a>
 
 **Projects, experience and a chat that answers questions about my work**
 
@@ -70,7 +70,7 @@ Fullstack developer with 4+ years of experience, mostly on the front end. I like
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gon159x&theme=tokyonight" width="49%" alt="GitHub stats" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gon159x&theme=tokyonight" width="49%" alt="Top languages by commit" />
 
-<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" height="56" alt="Visit my portfolio" /></a>
+<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" width="370" alt="Visit my portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b82f6&height=100&section=footer" width="100%" alt="" />
 
