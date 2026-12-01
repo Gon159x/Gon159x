@@ -1,52 +1,77 @@
-# Hola me llamo Gonzalo! 👋🏻
+<div align="center">
 
-![Gonzalo Barroso](https://user-images.githubusercontent.com/49082107/197913291-9927a787-b78b-4bd7-b64a-34171ecd621f.gif)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b82f6&height=200&section=header&text=Gonzalo%20Barroso&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Semi%20Senior%20Fullstack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Gonzalo Barroso, Semi Senior Fullstack Developer" />
 
-Hola! mi nombre completo es Carlos Gonzalo Barroso, Gon159x en internet. Naci en San Luis, Argentina
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=React+%7C+React+Native+%7C+Node.js;Next.js+and+TypeScript;AI+agents+and+RAG;Based+in+San+Luis%2C+Argentina" alt="React, React Native, Node.js, Next.js, TypeScript, AI agents and RAG" />
 
+<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" height="56" alt="Visit my portfolio" /></a>
 
+**Projects, experience and a chat that answers questions about my work**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gonzalo-barroso-4ab95b164/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gonzalo.barroso94@gmail.com)
 
-## Educacion 👨🏻•🎓
+</div>
 
-2012-2019 | Ingenieria en informatica UNSL Argentina, San Luis
+## 👋 About me
 
-​
+Fullstack developer with 4+ years of experience, mostly on the front end. I like simple solutions, I learn fast and I enjoy mentoring teammates.
 
-2022 | Henry full stack web developer
+- 📱 Web and mobile products with React, React Native and Node.js
+- 🤖 I work with AI coding agents, guided by written rules that I maintain
+- 🎓 Computer Engineering coursework up to 5th year (UNSL) and Fullstack graduate from Henry
+- 🌎 Spanish (native). English: reading and listening C1, written B2, spoken B1
+- 💼 Open to new opportunities
 
-## Lenguajes y tecnologias 👨🏻•💻
+## 🛠️ Tech stack
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Less](https://img.shields.io/badge/less-2B4C80?style=for-the-badge&logo=less&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+**Front end and mobile**
 
-## Statistics 🧐
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, Material UI" />
 
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gon159x&theme=radical)](https://github.com/gon159x/github-readme-stats)
+**Back end and data**
 
-## Mas sobre mi 👀
-<a href= "https://www.linkedin.com/in/gonzalo-barroso-4ab95b164/">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
-<a href = "https://portfolio-nine-xi-46.vercel.app/">![Portfolio]([https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139](https://portfolio-2026-gonzalo.vercel.app/))</a>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,spring,mongodb,postgres" alt="Node.js, Express, Python, Java, Spring, MongoDB, PostgreSQL" />
 
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone_RAG-1C17FF?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
 
+**Tools**
 
-## Numero de visitas ✅
-![Visitor Count](https://profile-counter.glitch.me/gon159x/count.svg)
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,figma" alt="Git, GitHub, Docker, AWS, Vercel, Figma" />
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **smart-commit-ia** | CLI that reads your `git diff` and writes contextual commit messages with language models | Node.js, OpenRouter | [Code](https://github.com/Gon159x/smart-commit-ia) · [npm](https://www.npmjs.com/package/smart-commit-ia) |
+| **Relay** | Voice-driven workflow for coding agents. I design and direct it, and AI agents write much of the code | Node.js, Android, Java, Whisper, Python | [Website](https://relay-web.app/) |
+| **Paint with React** | Small drawing app to practice React and Tailwind | React, TypeScript, Tailwind | [Demo](https://paint-proyect-with-react.vercel.app) · [Code](https://github.com/Gon159x/paint_proyect_with_react) |
+
+## 💼 Experience
+
+| When | Where | What I did |
+|---|---|---|
+| Sep 2025 - Nov 2026 | **[Monetae](https://monetae.io/)** | Digital assets fintech. Sign-up, verification and transaction flows in the mobile app |
+| Jul 2024 - Nov 2026 | **Cifras** | Front-end Lead. Modernization of a production ERP used by about 500 SMEs |
+| Dec 2022 - Jul 2024 | **Roadr** | Fullstack developer. Real-time roadside assistance for a U.S. startup |
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gon159x&theme=tokyonight" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gon159x&theme=tokyonight" width="49%" alt="Top languages by commit" />
+
+<a href="https://portfolio-2026-gonzalo.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VISIT_MY_PORTFOLIO-F97316?style=for-the-badge" height="56" alt="Visit my portfolio" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3b82f6&height=100&section=footer" width="100%" alt="" />
+
+</div>
